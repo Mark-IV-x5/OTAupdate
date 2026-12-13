@@ -1,14 +1,14 @@
 {
   "name": "WiFiClock_Green",
   "about": "WiFi часы на ESP",
-  "version": "1.3",
-  "notes": "20.11.2026 - добавлена пищалка, фикс ошибки NTP и возврата в режим часов.",
+  "version": "7.2",
+  "notes": "13.12.2026 - фактически v2.2 Перевод на версию с OTA через LittleFS",
   "builds": [
     {
       "chipFamily": "ESP8266",
       "parts": [
         {
-          "path": "https://raw.githubusercontent.com/Mark-IV-x5/OTAupdate/main/WiFiClock_Green_v1.3.bin",
+          "path": "https://raw.githubusercontent.com/Mark-IV-x5/OTAupdate/main/WiFiClock_Green_v2.2.bin",
           "offset": 0
         }
       ]
