@@ -1,3 +1,3 @@
-2.3
+2.4
 13.12.2026 - OTA через LittleFS
 https://raw.githubusercontent.com/Mark-IV-x5/OTAupdate/main/WiFiClock_Green_v2.3.bin
