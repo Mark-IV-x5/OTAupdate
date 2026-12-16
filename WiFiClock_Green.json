@@ -2,13 +2,13 @@
   "name": "WiFiClock_Green",
   "about": "WiFi часы на ESP",
   "version": "7.2",
-  "notes": "13.12.2026 - фактически v2.2 Перевод на версию с OTA через LittleFS",
+  "notes": "15.12.2026 - фактически v2.2 Перевод на версию с OTA через LittleFS",
   "builds": [
     {
       "chipFamily": "ESP8266",
       "parts": [
         {
-          "path": "https://raw.githubusercontent.com/Mark-IV-x5/OTAupdate/main/WiFiClock_Green_v2.3.bin",
+          "path": "https://raw.githubusercontent.com/Mark-IV-x5/OTAupdate/main/WiFiClock_Green_v2.4.bin",
           "offset": 0
         }
       ]
